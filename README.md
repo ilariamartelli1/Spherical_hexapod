@@ -1,7 +1,7 @@
 # Spherical_hexapod
 Project of a spherical hexapod robot, developed in a team of three colleagues of the Robotics and Automation master degree
 
-See Relazione_Progetto_Meccanica_dei_Robot.pdf for the whole report on the project execution
+See Spherical_exapod_report.pdf for the whole report on the project execution
 
 Video of the working prototype:
 
